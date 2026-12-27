@@ -1,0 +1,35 @@
+collision_obvious_avoided: dead-phone, no-signal, asleep, busy, traffic, missed-notification, cat, shower, meeting-ran-long, plain-forgot
+01 Sorry, I read this at 7:42, said 'two minutes' out loud to an empty room, and believed me.
+02 Sorry, I stopped to buy flowers for being late, which made me later, but now there are flowers.
+03 Sorry, I read this at 7:42, composed three replies in my head, and sent every one of them to nobody.
+04 Sorry, I typed 'on my way' at 6:10, felt so accomplished I celebrated, and forgot the actual leaving.
+05 Sorry, I wasn't ignoring you; I was rehearsing a casual reply so long it became a formal apology.
+06 Sorry, my phone was in my hand the whole time, which is how I lost three hours to a video about soup.
+07 Sorry, I put my phone face-down to be present, then spent the evening wondering if it missed me.
+08 Sorry, I drafted this reply in the shower, it was perfect, and it rinsed off.
+09 Sorry, I was waiting for a moment when I could reply properly, and it kept not being this one.
+10 Sorry, I read your message, nodded at my phone like that counted, and walked away.
+11 Sorry, autocorrect changed 'yes' to 'yesterday' and I panicked instead of fixing it.
+12 Sorry, I kept opening this chat to reply and closing it to think, and now it's a hobby.
+13 Sorry, I was on time in my head, where traffic is imaginary and I am very punctual.
+14 Sorry, I left at the right time for the wrong day.
+15 Sorry, I set five alarms and negotiated with all of them.
+16 Sorry, I was ready at seven; unfortunately I was ready for tomorrow.
+17 Sorry, my 'five more minutes' has a family now.
+18 Sorry, I took a shortcut I invented, and it had a sequel.
+19 Sorry, I followed my own directions, and I am not a reliable source.
+20 Sorry, I was dressed, fed, and emotionally in another timezone.
+21 Sorry, I checked the time so often I forgot to use it.
+22 Sorry, I was waiting for my motivation, and it also replied late.
+23 Sorry, I read this between two snoozes and dreamed I answered.
+24 Sorry, I typed a reply, deleted it for tone, and the tone won.
+25 Sorry, I was being spontaneous, which took planning.
+26 Sorry, I rehearsed arriving calmly for so long that calm expired.
+27 Sorry, I was early for the version of this that started an hour later.
+28 Sorry, my calendar said 'soon' and I trusted its confidence.
+29 Sorry, I got ready in record time, then sat down to recover from it.
+30 Sorry, I was on my way twice: once in intention, once just now.
+31 Sorry, I read it at a red light, composed the answer, and delivered it to the windshield.
+32 Sorry, I put 'reply' on my to-do list and felt the satisfaction of listing it.
+pairwise_winner_pattern: 01 beats 02 (stealable, single breath, punchline last word), 01 beats 03 (scene tighter), 01 beats 10 (exact time detail), 01 beats 24 (genuine excuse not meta), 01 vs old entry rank364/1981 score603021: new mechanism self-deception vs prior, clearer scene
+chosen: 01
