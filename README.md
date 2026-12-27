@@ -1,6 +1,6 @@
 # Sorry I'm Late
 
-Prints one late-reply excuse line (90 characters).
+Prints one late-reply excuse line (96 characters).
 
 ## Usage
 
