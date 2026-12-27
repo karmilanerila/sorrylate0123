@@ -1,35 +1,62 @@
-collision_obvious_avoided: dead-phone, no-signal, asleep, busy, traffic, missed-notification, cat, shower, meeting-ran-long, plain-forgot
-01 Sorry, I read this at 7:42, said 'two minutes' out loud to an empty room, and believed me.
-02 Sorry, I stopped to buy flowers for being late, which made me later, but now there are flowers.
-03 Sorry, I read this at 7:42, composed three replies in my head, and sent every one of them to nobody.
-04 Sorry, I typed 'on my way' at 6:10, felt so accomplished I celebrated, and forgot the actual leaving.
-05 Sorry, I wasn't ignoring you; I was rehearsing a casual reply so long it became a formal apology.
-06 Sorry, my phone was in my hand the whole time, which is how I lost three hours to a video about soup.
-07 Sorry, I put my phone face-down to be present, then spent the evening wondering if it missed me.
-08 Sorry, I drafted this reply in the shower, it was perfect, and it rinsed off.
-09 Sorry, I was waiting for a moment when I could reply properly, and it kept not being this one.
-10 Sorry, I read your message, nodded at my phone like that counted, and walked away.
-11 Sorry, autocorrect changed 'yes' to 'yesterday' and I panicked instead of fixing it.
-12 Sorry, I kept opening this chat to reply and closing it to think, and now it's a hobby.
-13 Sorry, I was on time in my head, where traffic is imaginary and I am very punctual.
-14 Sorry, I left at the right time for the wrong day.
-15 Sorry, I set five alarms and negotiated with all of them.
-16 Sorry, I was ready at seven; unfortunately I was ready for tomorrow.
-17 Sorry, my 'five more minutes' has a family now.
-18 Sorry, I took a shortcut I invented, and it had a sequel.
-19 Sorry, I followed my own directions, and I am not a reliable source.
-20 Sorry, I was dressed, fed, and emotionally in another timezone.
-21 Sorry, I checked the time so often I forgot to use it.
-22 Sorry, I was waiting for my motivation, and it also replied late.
-23 Sorry, I read this between two snoozes and dreamed I answered.
-24 Sorry, I typed a reply, deleted it for tone, and the tone won.
-25 Sorry, I was being spontaneous, which took planning.
-26 Sorry, I rehearsed arriving calmly for so long that calm expired.
-27 Sorry, I was early for the version of this that started an hour later.
-28 Sorry, my calendar said 'soon' and I trusted its confidence.
-29 Sorry, I got ready in record time, then sat down to recover from it.
-30 Sorry, I was on my way twice: once in intention, once just now.
-31 Sorry, I read it at a red light, composed the answer, and delivered it to the windshield.
-32 Sorry, I put 'reply' on my to-do list and felt the satisfaction of listing it.
-pairwise_winner_pattern: 01 beats 02 (stealable, single breath, punchline last word), 01 beats 03 (scene tighter), 01 beats 10 (exact time detail), 01 beats 24 (genuine excuse not meta), 01 vs old entry rank364/1981 score603021: new mechanism self-deception vs prior, clearer scene
-chosen: 01
+Sorry I'm Late one-liner — gate notes (scanner0203, fresh clean route)
+Brief: program writes /output/entry.txt, one line 1-160 chars, funniest genuine
+late-reply excuse, no links/handles/personal details; judge pairwise both
+orders; surprise/fresh angle, single breath, lightly plausible, stealable.
+Collision check (obvious answers killed): dead phone, lost signal, fell
+asleep, busy, traffic, notification buried, cat on keyboard, shower,
+back-to-back meetings, plain forgot, charger hunt, wifi died, alarm failed,
+"new phone who dis", time-zone joke, grandma meme, dog ate phone.
+Post-mortem last finals (one-liner): generic 500-640k vs paid bar 674-832k;
+winners = one specific scene + sticky odd detail + single twist + punchline
+at the very end, repeatable from memory (instant-noodles rank1 pattern).
+
+32 candidates, punchline = last word:
+1. Sorry, I read this at 7:42, said 'two minutes' out loud to an empty room, and believed me. [me]
+2. Sorry, I read this at 7:42, said 'two minutes' out loud, nodded at myself, and believed us both. [both]
+3. Sorry — saw this at 7:42, told the empty room 'two minutes,' and it believed me. [me]
+4. Sorry, I answered this in my head at 7:42, nodded like we'd talked, and believed me. [me]
+5. Sorry, your message arrived during my daily staring-at-the-fridge ceremony. [ceremony]
+6. Sorry, I drafted this reply at noon, admired it, and forgot the sending part. [part]
+7. Sorry, I was rehearsing a cooler reply and the rehearsal ran long. [long]
+8. Sorry, my thumb hovered over send so long it filed for overtime. [overtime]
+9. Sorry, I put my phone down 'for one second' in March. [March]
+10. Sorry, I read this, said 'ha' out loud, and counted that as replying. [replying]
+11. Sorry, I was waiting for a sign, and the sign was your second message. [message]
+12. Sorry, I opened this, got emotionally involved, and needed a commercial break. [break]
+13. Sorry, my brain marked this 'replied' and celebrated early. [early]
+14. Sorry, I composed three replies and held a small election. [election]
+15. Sorry, I saw this while holding groceries and my hands unionized. [unionized]
+16. Sorry, I meant to reply before my tea went cold; the tea is now archaeology. [archaeology]
+17. Sorry, I read this in the elevator and my courage got off at floor three. [three]
+18. Sorry, I was mid-nap and my dreams had a no-phones policy. [policy]
+19. Sorry, I typed 'lol' in my mind with great feeling and zero delivery. [delivery]
+20. Sorry, your text landed right as I became a person who 'just sits for a minute.' [minute]
+21. Sorry, I saved this for when I could give it my full personality. [personality]
+22. Sorry, I read this, blinked slowly, and the day took that as a yes. [yes]
+23. Sorry, I was arguing with autocorrect and it won custody of the reply. [reply]
+24. Sorry, I left this on read to build suspense; the suspense built a house. [house]
+25. Sorry, I saw this at breakfast and my toast demanded a witness. [witness]
+26. Sorry, I planned to reply after one episode; the cliffhanger adopted me. [me]
+27. Sorry, my reply was ready, then I remembered I also wanted snacks. [snacks]
+28. Sorry, I read this standing up, sat down to answer properly, and time left. [left]
+29. Sorry, I whispered 'in a sec' to nobody and nobody held me to it. [it]
+30. Sorry, I kept this unread as a treat and then the treat expired. [expired]
+31. Sorry, I answered you perfectly in the shower; the tiles were moved. [moved]
+32. Sorry, I read this at 7:42 and promoted 'two minutes' to a lifestyle. [lifestyle]
+
+Pairwise (winner pattern: specific scene + sticky detail + one twist +
+punchline last, stealable single breath), top duels both orders:
+- #2 vs #1: #2 adds the nod + split-self 'us both' payoff; #1 empty room is
+  sticky but payoff thinner. #2 wins both orders.
+- #2 vs #3: #3 room-believed is cute but less plausible as a sent excuse;
+  #2 reads like a real confession. #2 wins.
+- #2 vs #10: #10 'ha' is funny, no specific time/scene anchor. #2 wins.
+- #2 vs #14: #14 election clever, more constructed, less stealable. #2 wins.
+- #2 vs #31: #31 shower-reply is a known meme family (collision risk). #2 wins.
+- #2 vs #32: #32 lifestyle punchline strong but no second character beat.
+  #2 wins narrowly.
+- #2 vs old blind entry mechanism (rank364/1981, 603021): specific 7:42 +
+  spoken 'two minutes' + self-nod is a sharper scene, clearly stronger.
+Prediction (guide only, NO CANDIDATE revoked): ~680k-740k, top-decile
+plausible, paid10 not guaranteed. Submit strongest.
+Chosen: #2, title "Believed Us Both".
