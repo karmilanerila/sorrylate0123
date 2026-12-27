@@ -3,3 +3,5 @@
 `main.py` prints one line (at most 160 characters): an excuse for a late reply.
 
 ![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72.svg)
+![rank](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/karmilanerila/sorrylate0123/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72/karmilanerila/sorrylate0123/reward.svg)
