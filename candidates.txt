@@ -1,0 +1,51 @@
+collision_killed: traffic, alarm-snooze, phone-died, dog-ate, cat-on-keyboard, wifi-down, shower, busy-meetings, forgot, fell-asleep, timezone, notifications-buried, dream-reply(used), archaeology-file(riding), houseplant(own-prior), elections(own-prior)
+family=ledger-compensation
+1 Sorry, I read your text at 9:04, agreed instantly, defended you twice since, and never told the one person waiting: you.
+2 Sorry — I agreed with you at 9:04, defended you in two arguments since, and forgot only the smallest step: typing.
+3 Sorry I'm late; I have already told three people your news like I replied on time, so socially, I was punctual.
+family=customer-service
+4 Sorry, your text was important to me: it held six days, heard the playlist twice, and finally reached the only operator on duty — me.
+5 Sorry, your message entered my inbox queue at position 41 and got promoted only when it started paying rent.
+family=family-chat
+6 Sorry, I answered you in the family group chat by accident, my aunt liked it, and correcting it felt like a second crime.
+7 Sorry — I replied in my head at 9:04, then my aunt liked the silence in the family chat, and I could not ruin her streak.
+family=bureaucracy-audit
+8 Sorry, your 'quick question' arrived with three attachments and a deadline, so I treated it like a tax audit: professionally, and eventually.
+9 Sorry, I stamped your message 'urgent' on Tuesday, and the stamp has been doing all the work since: bureaucracy.
+family=calendar-work
+10 Sorry, I put 'reply' on my calendar for 9:15, snoozed it eleven times, and it now has seniority over me at work.
+11 Sorry, your text arrived during a meeting about communication, and we adjourned before anyone communicated: minutes.
+family=courtroom
+12 Sorry, your text entered evidence at 9:04, and the jury of my excuses needed six days to reach a verdict: guilty.
+13 Sorry, I pleaded the fifth to your message for a week, then remembered this was not a deposition: brunch.
+family=medical
+14 Sorry, I treated your message like a symptom: searched it at 2 a.m., feared the worst, and waited for it to heal itself.
+15 Sorry, your text needed a second opinion, so I showed it to my ceiling at 3 a.m. and the ceiling abstained.
+family=sports-replay
+16 Sorry, I read your message like a referee reviewing a foul: frame by frame, crowd booing, decision six days later: play on.
+17 Sorry, I kept your text on the bench for six days, then sent it in during garbage time: coach.
+family=physical-slapstick
+18 Sorry, your message arrived while I was holding a ladder for a man who said 'one second' sometime in 2019.
+19 Sorry, I read this with both hands full of groceries and a baguette, and the baguette made an executive decision: no.
+family=literal-instruction
+20 Sorry — you wrote 'no rush,' and I obeyed the single most dangerous instruction in all of texting: literally.
+21 Sorry, you said 'whenever,' so I booked this reply for whenever, and whenever finally RSVP'd: today.
+family=draft-perfectionism
+22 Sorry, I drafted 'sounds good!' at 8:12, then spent four days verifying whether it did, in fact, sound good.
+23 Sorry, my first reply had a typo, my second had a tone, and my third required a small legal department: silence.
+family=time-travel
+24 Sorry, I answered this in a timeline where I am organized; the message just took six days to cross over: customs.
+25 Sorry, past me promised future me would reply, and future me has filed a formal complaint: betrayal.
+family=food
+26 Sorry, your text arrived mid-noodle, and I refuse to make decisions with broth on my chin: dignity.
+27 Sorry, I read this while waiting for toast, and the toast and I both popped up six days later: browned.
+family=weather
+28 Sorry, your message landed during a heatwave, so I stored it somewhere cool and forgot the location: fridge.
+29 Sorry, I meant to reply before the rain, then the rain and I both stayed in for six days: puddles.
+family=apology-economics
+30 Sorry, I was saving this apology for a bigger occasion, then realized six days of silence was the occasion: interest.
+31 Sorry, my guilt charged me daily for this reply, and I finally paid in full with embarrassment: receipt.
+family=technology-log
+32 Sorry, I opened your text, saw my own typing dots appear, panicked at the commitment, and closed the app: dots.
+pairwise: orderA #1>#4>#6>#2 density exact-time+compensation+last-word-you; orderB reversed #1 still wins vs archaeology-riding (human ledger beats filing metaphor, sendable, single breath) and vs winner-pattern anchors top1~831000 cutoff~674331 own_median~544708; pred_raw~695000 haircut150000 pred_corrected~545000 guidance-only NO-CANDIDATE-revoked submit strongest
+FINAL: #1
