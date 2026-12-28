@@ -6,8 +6,12 @@ ENTRY = "Sorry, I filed your message under 'reply properly,' which is where text
 def main():
     assert "\n" not in ENTRY and "\r" not in ENTRY
     assert 0 < len(ENTRY) <= 160, len(ENTRY)
-    out = Path(__file__).parent / "output" / "entry.txt"
-    out.parent.mkdir(parents=True, exist_ok=True)
+    out = Path("/output/entry.txt")
+    try:
+        out.parent.mkdir(parents=True, exist_ok=True)
+    except OSError:
+        out = Path(__file__).parent / "output" / "entry.txt"
+        out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(ENTRY + "\n", encoding="utf-8")
     print(f"{len(ENTRY)} chars, 1 line")
 
